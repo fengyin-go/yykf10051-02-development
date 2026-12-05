@@ -6,6 +6,9 @@ from app.services.segment import SegmentService
 from app.services.crack import CrackService
 from app.services.pothole import PotholeService
 from app.services.rut import RutService
+from app.services.rutline import RutBasisService
+from app.services.gradepending import GradePendingService
+from app.services.rutreview import RutReviewService
 from app.services.grade import GradeService
 from app.services.repair import RepairService
 from app.services.texture import TextureService
@@ -28,6 +31,9 @@ SERVICES: dict[str, BaseModuleService] = {
     "crack": CrackService(),
     "pothole": PotholeService(),
     "rut": RutService(),
+    "rutbasis": RutBasisService(),
+    "gradepending": GradePendingService(),
+    "rutreview": RutReviewService(),
     "grade": GradeService(),
     "repair": RepairService(),
     "texture": TextureService(),
